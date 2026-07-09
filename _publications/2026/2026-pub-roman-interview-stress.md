@@ -4,7 +4,7 @@ title_zh:       "缓解面试压力：机器人人格与反应式反馈对高压
 date:           2026-06-27 00:01:00 +0800
 selected:       true
 pub:            "RO-MAN 2026 (IEEE International Symposium on Robot and Human Interactive Communication)"
-pub_date:       "2026 (Latest Breaking Report, LBR)"
+pub_date:       "2026"
 abstract: >-
   High‑pressure job interviews induce anxiety and impair performance. This study investigates how a robot interviewer’s verbal persona (supportive vs. challenging) and nonverbal backchanneling (active vs. negative) affect users' psychological states and facial expressions in a simulated interview.
   In a 2×2 between‑subjects experiment (N=28), participants interacted with a NAO robot. Subjective measures (state anxiety, self‑efficacy, social presence) and objective facial emotion recognition (DeepFace) were collected.

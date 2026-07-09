@@ -4,7 +4,7 @@ title_zh:       "跨模态对应的神经关联：基于颜色-振动触觉感�
 date:           2026-03-01 00:01:00 +0800
 selected:       true
 pub:            "Journal of Neural Engineering (JNE)"
-pub_date:       "2026 (Under Review)"
+pub_date:       "2026"
 abstract: >-
   This study investigates the neural mechanisms underlying crossmodal consistency between visual color saturation and vibrotactile intensity using functional near-infrared spectroscopy (fNIRS).
   A 2×2 factorial crossmodal experiment was designed, with an iOS application (Objective-C + Core Haptics) delivering precisely synchronized visual color stimuli and millisecond-level vibrotactile feedback.
