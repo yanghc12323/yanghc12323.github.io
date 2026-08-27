@@ -61,7 +61,7 @@
                         {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}
                         {%- endif -%}
                         <a class="pr-3 no-break" target="_blank" href="{{ gscholar_url }}">
-                            <i class="fab fa-google-scholar"></i> Google Scholar
+                            <i class="ai ai-google-scholar"></i> Google Scholar
                         </a>
                         {% endif %}
                         
@@ -91,7 +91,13 @@
 
                         {% if site.data.profile.orcid %}
                         <a class="pr-3 no-break" target="_blank" href="https://orcid.org/{{ site.data.profile.orcid }}">
-                            <i class="fab fa-orcid"></i> ORCID
+                            <i class="ai ai-orcid"></i> ORCID
+                        </a>
+                        {% endif %}
+
+                        {% if site.data.profile.researchgate %}
+                        <a class="pr-3 no-break" target="_blank" href="{{ site.data.profile.researchgate }}">
+                            <i class="ai ai-researchgate"></i> ResearchGate
                         </a>
                         {% endif %}
                     </div>
