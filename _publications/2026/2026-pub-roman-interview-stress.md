@@ -27,5 +27,5 @@ authors:
   - Yusi Dong
   - Pei-Luen Patrick Rau*
 links:
-  Paper: https://www.ro-man2026.org
+  Paper: https://arxiv.org/abs/2611.17830
 ---
