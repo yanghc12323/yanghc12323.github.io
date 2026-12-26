@@ -20,7 +20,7 @@ researchgate: "https://www.researchgate.net/profile/Haochen-Yang-16/research"
 short_bio_text_justify: true
 short_bio: >-
   <p>
-    I'm currently pursuing a B.S. in Mathematical Foundations & Industrial Engineering at Weiyang College, Tsinghua University (GPA: 3.7/4.0, top 30%).
+    I'm currently pursuing a B.S. in Mathematical Foundations & Industrial Engineering at Weiyang College, Tsinghua University (top 30%).
     My research interests focus on <strong>Human-Computer Interaction, Intelligent System User Experience, Cognitive Ergonomics, and AI-Driven Interactive Systems</strong>.
   </p>
   <p>
@@ -33,7 +33,7 @@ short_bio: >-
   </p>
 short_bio_zh: >-
   <p>
-    目前于清华大学未央书院攻读数学基础与工业工程学士学位（GPA: 3.7/4.0，前30%）。
+    目前于清华大学未央书院攻读数学基础与工业工程学士学位（前30%）。
     研究方向聚焦于<strong>人机交互、智能系统用户体验、认知工效学以及AI驱动的交互系统</strong>。
   </p>
   <p>
@@ -93,6 +93,20 @@ experience:
   dept: Youth League Committee, Weiyang College
   dept_zh: 未央书院团委
   date: Feb. 2025 - Dec. 2025
+
+projects:
+- name: "Example Industry Project Title (replace me)"
+  name_zh: "横向项目名称（示例，请替换）"
+  logo: /assets/images/badges/Shokz.jpg
+  role: Research Assistant
+  role_zh: 研究助理
+  partner: Shokz (Shenzhen Shaoyin Technology Co., Ltd.)
+  partner_zh: 韶音科技（深圳市韶音科技有限公司）
+  description: >-
+    One-sentence description of the project goal, method, and your contribution. Replace with your actual industry project.
+  description_zh: >-
+    一句话描述项目目标、研究方法与你的贡献。请替换为真实的横向项目内容。
+  date: Jun. 2026 - Aug. 2026
 
 awards:
 - name: Tsinghua University Outstanding Communist Youth League Member

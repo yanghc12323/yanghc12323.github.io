@@ -19,6 +19,7 @@ en:
   widgets:
     education: "Education"
     experience: "Experience"
+    projects: "Projects"
     honors_awards: "Honors & Awards"
     news: "News"
     view_all: "view all"
@@ -48,6 +49,7 @@ zh:
   widgets:
     education: "教育背景"
     experience: "工作经历"
+    projects: "项目经历"
     honors_awards: "荣誉与奖项"
     news: "最新动态"
     view_all: "查看全部"
