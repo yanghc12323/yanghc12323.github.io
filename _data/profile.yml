@@ -95,18 +95,18 @@ experience:
   date: Feb. 2025 - Dec. 2025
 
 projects:
-- name: "Example Industry Project Title (replace me)"
-  name_zh: "横向项目名称（示例，请替换）"
-  logo: /assets/images/badges/Shokz.jpg
-  role: Research Assistant
-  role_zh: 研究助理
-  partner: Shokz (Shenzhen Shaoyin Technology Co., Ltd.)
-  partner_zh: 韶音科技（深圳市韶音科技有限公司）
+- name: "User Perception of AI-Enhanced Smartphone Photography"
+  name_zh: "基于智能手机的 AI 影像效果感知人因研究与探索"
+  logo: /assets/images/badges/Huawei.png
+  role: Research Team Member
+  role_zh: 项目成员
+  partner: Huawei
+  partner_zh: 华为
   description: >-
-    One-sentence description of the project goal, method, and your contribution. Replace with your actual industry project.
+    Investigated user perceptions and acceptance of AI-enhanced smartphone photography through large-scale surveys (N = 287), interactive prototyping, eye-tracking experiments, and user interviews. Examined how user preferences and acceptance thresholds varied across photography scenarios, AI editing strategies, and degrees of visual modification. Translated quantitative and qualitative findings into user personas and actionable design recommendations for AI-powered imaging features.
   description_zh: >-
-    一句话描述项目目标、研究方法与你的贡献。请替换为真实的横向项目内容。
-  date: Jun. 2026 - Aug. 2026
+    通过大规模调查（N = 287）、交互式原型设计、眼动追踪实验和用户访谈，研究了用户对AI增强智能手机摄影的感知与接受度。考察了用户偏好和接受阈值如何随摄影场景、AI编辑策略以及视觉修改程度的不同而变化。并将定量与定性研究结果转化为用户画像和针对AI驱动影像功能的可操作设计建议。
+  date: Mar. 2026 - Mar. 2027
 
 awards:
 - name: Tsinghua University Outstanding Communist Youth League Member
